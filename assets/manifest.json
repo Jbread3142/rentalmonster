@@ -1,0 +1,570 @@
+{
+  "source": "https://semoga.net/",
+  "capturedAt": "2026-12-09",
+  "assets": [
+    {
+      "url": "https://semoga.speedgabia.com/2/0-1.gif",
+      "relativePath": "assets/images/2-0-1.gif",
+      "bytes": 73937,
+      "sha256": "f6a93c87ce27bf580aa6721025a93362eb44c592b53c3d1c13cea0e3f8183c04"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/0-2-2.jpg",
+      "relativePath": "assets/images/2-0-2-2.jpg",
+      "bytes": 209479,
+      "sha256": "c2a2dd0f9f68d9d0132b5f2416a6ff765cd7b43b794ff3b723fb6846971805c8"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/banner-2.jpg",
+      "relativePath": "assets/images/2-banner-2.jpg",
+      "bytes": 233145,
+      "sha256": "31ac02c13f395913948c5d65a22bc2b33e4f21380e28140ba12830cba83121f3"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/banner-3.jpg",
+      "relativePath": "assets/images/2-banner-3.jpg",
+      "bytes": 137972,
+      "sha256": "0db9b13cf1dc867ffe15abdbb22b5ac8f544eb1dc658cf2a57dc8a9d38dba626"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/0-3.jpg",
+      "relativePath": "assets/images/2-0-3.jpg",
+      "bytes": 38047,
+      "sha256": "1bc5d3da606662b99084a6f98f1731e4cb3f0912a4351a3a001ae37b11126a75"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/0-4.jpg",
+      "relativePath": "assets/images/2-0-4.jpg",
+      "bytes": 40804,
+      "sha256": "acc113fec31d52378b7129331053300eda23a5a9e9ebe5bebd46c05e68c4ab6c"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/0-5.jpg",
+      "relativePath": "assets/images/2-0-5.jpg",
+      "bytes": 36350,
+      "sha256": "2c4fb4d36a8143278fd4d29f659d56f0ce1fe0668a33f0a00df88b8a056951a6"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/1-1.jpg",
+      "relativePath": "assets/images/2-1-1.jpg",
+      "bytes": 24123,
+      "sha256": "1872ce9564189dfb4d2431bce0c7e6ad65c398f5d99ebc073c83c5b9d137cf8b"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/3-1.jpg",
+      "relativePath": "assets/images/2-3-1.jpg",
+      "bytes": 11342,
+      "sha256": "a4a4b8e27bb0a30f2c2c1d70565f49ff703d349f46adc2a1aca7464337e02bb6"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/3-2.jpg",
+      "relativePath": "assets/images/2-3-2.jpg",
+      "bytes": 15403,
+      "sha256": "5f932546b3ebe097f55b0dba8f2ef15d153779212617eb35fd349dd2778931a0"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/3-8.jpg",
+      "relativePath": "assets/images/2-3-8.jpg",
+      "bytes": 12771,
+      "sha256": "81044c795b477d9f6499d6a052a1cdd6b182377da30a2aa6be4fe4a7424a7bfc"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/3-4.jpg",
+      "relativePath": "assets/images/2-3-4.jpg",
+      "bytes": 12841,
+      "sha256": "3b00f2b9a8bb0f7b8b664bd1c4845a03a28529bd23d5674fc8b776eab2ae2d52"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/3-7.jpg",
+      "relativePath": "assets/images/2-3-7.jpg",
+      "bytes": 14227,
+      "sha256": "8122a7eb3caa098ab66184546cf8c4ab2c92c7ed1d22ba6844d38d314c2e3c85"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/3-5.jpg",
+      "relativePath": "assets/images/2-3-5.jpg",
+      "bytes": 10938,
+      "sha256": "ce260f2c112e17bec57f7288d8af8c32f838ec1651f86f6f4c91de42b0310f9b"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/3-6.jpg",
+      "relativePath": "assets/images/2-3-6.jpg",
+      "bytes": 14172,
+      "sha256": "a9a25e3a1d3c95d7a5ac528f950981d4b85a1a132ed5cf524200953fd9860f38"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/1-2.jpg",
+      "relativePath": "assets/images/2-1-2.jpg",
+      "bytes": 25867,
+      "sha256": "84e67e9ea7dd7132214fa0e7eb720a737f77bd1dec3385cc1c5116ea49b38de3"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/3-3.jpg",
+      "relativePath": "assets/images/2-3-3.jpg",
+      "bytes": 9189,
+      "sha256": "41f40d7331d5658cf76b0275505f139842198947b30ad230ed025e3a8f7cfce3"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/3-11.jpg",
+      "relativePath": "assets/images/2-3-11.jpg",
+      "bytes": 11583,
+      "sha256": "d6ded2792e7989e57871e03af78014ed741341e2f35d508beaaecf87c35a8cd3"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/1-3.jpg",
+      "relativePath": "assets/images/2-1-3.jpg",
+      "bytes": 27691,
+      "sha256": "aef37a4c30d44998bd683f96fbb446cd99c704f13e927f114edcae11d3e3548f"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/3-10.jpg",
+      "relativePath": "assets/images/2-3-10.jpg",
+      "bytes": 10882,
+      "sha256": "e7d4d967f9885bed3764001f9f0a29e20a750d866a0f7729e80a0eba8c64e7fb"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/3-9.jpg",
+      "relativePath": "assets/images/2-3-9.jpg",
+      "bytes": 15259,
+      "sha256": "41ad973f5e94e1089afe9320306bf2da2adbd4407c83853f491b1035c236dc34"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/1-4.jpg",
+      "relativePath": "assets/images/2-1-4.jpg",
+      "bytes": 29419,
+      "sha256": "37f0bab32a7a860248ec7ef53cbd3fad9dda7a3604f0fe3fc51d565ef3c5bc1f"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/1-7.jpg",
+      "relativePath": "assets/images/2-1-7.jpg",
+      "bytes": 26947,
+      "sha256": "a14908341fa0d5dbee85b8d103f11a3608a1144310af20f4695c2be0d1b487c2"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/1-8.jpg",
+      "relativePath": "assets/images/2-1-8.jpg",
+      "bytes": 29807,
+      "sha256": "22ed9735fa51e7507da94a84161deee3495c8951ecdbea72aa3fc052e679db52"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/1-5.jpg",
+      "relativePath": "assets/images/2-1-5.jpg",
+      "bytes": 30023,
+      "sha256": "8a227c57f25c4e472c748c16e0a683bd3b4e502631c9fe8c48b3602daa4bda7d"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/1-6.jpg",
+      "relativePath": "assets/images/2-1-6.jpg",
+      "bytes": 22071,
+      "sha256": "d20f6c3063952a0b75f8cb66c0655bb0062b07ff6a6f3b108cce7326bc5945b0"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/1-9.jpg",
+      "relativePath": "assets/images/2-1-9.jpg",
+      "bytes": 38259,
+      "sha256": "bcd027e44866cf18b6735dc4323d9bf7f35472161ba6babf9f287f225d4bc608"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/3-13.jpg",
+      "relativePath": "assets/images/2-3-13.jpg",
+      "bytes": 11329,
+      "sha256": "4336c393f326122abfc3e195b99ea0f7014e61317951ee9962a82563b587f583"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/3-14.jpg",
+      "relativePath": "assets/images/2-3-14.jpg",
+      "bytes": 14011,
+      "sha256": "bac0136b87eb1e1f921b74b0057f87060cd5c319d26df03f7d994f53fe96e33f"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/1-10.jpg",
+      "relativePath": "assets/images/2-1-10.jpg",
+      "bytes": 35839,
+      "sha256": "c1b08122d0abe24bdd948bb1144867d5c23ae350a2b3f03b01a75996892103f8"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/3-18.jpg",
+      "relativePath": "assets/images/2-3-18.jpg",
+      "bytes": 13143,
+      "sha256": "9fac9d98877926a60148bc485a872ff35246865463032f34c2b91e991d9a1745"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/3-15.jpg",
+      "relativePath": "assets/images/2-3-15.jpg",
+      "bytes": 16322,
+      "sha256": "f614a3d6db28eaa4a9f94e85def81657a843cb14c88927aa11b60508dc9f9df4"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/3-19.jpg",
+      "relativePath": "assets/images/2-3-19.jpg",
+      "bytes": 12137,
+      "sha256": "03468f181f02b549f2202870d78debb61a2d76ba67076f087194e9ffe42187c4"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/3-20.jpg",
+      "relativePath": "assets/images/2-3-20.jpg",
+      "bytes": 10031,
+      "sha256": "4a6ca8f437c8b5dfdef1f44b43d27f0db17f9b75a1defb5c57846a087b3a381b"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/1-LG-1.jpg",
+      "relativePath": "assets/images/3-1-LG-1.jpg",
+      "bytes": 272178,
+      "sha256": "b427c50abc29791f40751cbc8ec1d11f241694304ce6451a0968f2058b8c62e5"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/2/0-6-6.jpg",
+      "relativePath": "assets/images/2-0-6-6.jpg",
+      "bytes": 81898,
+      "sha256": "d5ad333b8d9020eb7089a39888843a7f36a4359a2cee7d273def5a2e04879d42"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/1-LG-2-purifier.jpg",
+      "relativePath": "assets/images/3-1-LG-2-purifier.jpg",
+      "bytes": 704000,
+      "sha256": "32d456f2d93404eb1809714c57fe71e98594aed7bbac8eb35f4a6f1f9628cd5c"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/1-LG-3-Airpurifier.jpg",
+      "relativePath": "assets/images/3-1-LG-3-Airpurifier.jpg",
+      "bytes": 445235,
+      "sha256": "e5aef6d2f6f402447d41167252622e6630a91c90964eff8ec848078ac404d997"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/1-LG-7-Styler.jpg",
+      "relativePath": "assets/images/3-1-LG-7-Styler.jpg",
+      "bytes": 289889,
+      "sha256": "b3c83016b11ff6fd9ec68a1298e907256f70aff3f480f5b604d6d1052c5043d1"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/1-LG-4-MassageChair.jpg",
+      "relativePath": "assets/images/3-1-LG-4-MassageChair.jpg",
+      "bytes": 255964,
+      "sha256": "44e45288154f3fd16b00e5ca5005674c827eb2e5831bb7b194e6d475eb751e3b"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/1-LG-5-Induction.jpg",
+      "relativePath": "assets/images/3-1-LG-5-Induction.jpg",
+      "bytes": 342876,
+      "sha256": "046ed5fe30c22bdd7d97e3ad71f63d4aba1364d177e2366ffd90579bcaf559fe"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/1-LG-6-dryer.jpg",
+      "relativePath": "assets/images/3-1-LG-6-dryer.jpg",
+      "bytes": 391747,
+      "sha256": "4934b9914678b05accba88133259ba83a88fdd2d64e56911b2de2b31f012222b"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/1-LG-8-Dishwasher.jpg",
+      "relativePath": "assets/images/3-1-LG-8-Dishwasher.jpg",
+      "bytes": 248616,
+      "sha256": "95a0ffc914ce35cfcf46f8e9a1c4c9a46bf0ed94f052c0ec0123b94b33ecd626"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/2-SK-1.jpg",
+      "relativePath": "assets/images/3-2-SK-1.jpg",
+      "bytes": 287614,
+      "sha256": "9cea05fb4b6ce02bee8dd110ee09016637fd8a6049718a2e4d1863f2bde3c6d2"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/2-SK-1-purifier.jpg",
+      "relativePath": "assets/images/3-2-SK-1-purifier.jpg",
+      "bytes": 689448,
+      "sha256": "1fff6a6875764fc2544a8a9575ad4e69ac76c4c0ca8254c8f9dc799e2c6b65cb"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/2-SK-4-Airpurifier.jpg",
+      "relativePath": "assets/images/3-2-SK-4-Airpurifier.jpg",
+      "bytes": 354244,
+      "sha256": "cdf63dcf0ee4f7a4419e0948d0054498fa4e6d5f33c77a01bb3ef19dd4912d86"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/2-SK-5-Bidet.jpg",
+      "relativePath": "assets/images/3-2-SK-5-Bidet.jpg",
+      "bytes": 184173,
+      "sha256": "54978a75684d8feaa12e0d838ad2cc50ade5dd777980cb9f292275e34e70f533"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/2-SK-10-Mattress.jpg",
+      "relativePath": "assets/images/3-2-SK-10-Mattress.jpg",
+      "bytes": 206996,
+      "sha256": "253d24ef63c992c09bb595121ccc6396beef54065ee11440ec5f100199e719d0"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/3-Coway-1.jpg",
+      "relativePath": "assets/images/3-3-Coway-1.jpg",
+      "bytes": 268589,
+      "sha256": "1f9cc228c43778cb22d05b28f28a1567253cd9159825621fb66076c61584f07e"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/3-Coway-1-purifier.jpg",
+      "relativePath": "assets/images/3-3-Coway-1-purifier.jpg",
+      "bytes": 1260382,
+      "sha256": "08bda2d6e46ecaa25f40d7a18531c00495e08910ff40ecac6e93c55c48faa909"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/3-Coway-4-Airpurifier.jpg",
+      "relativePath": "assets/images/3-3-Coway-4-Airpurifier.jpg",
+      "bytes": 882831,
+      "sha256": "efda25522f53bd39d9e68d5daaa50b5b4e756cd52e4655db006387fe5f46652f"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/3-Coway-6-Bidet.jpg",
+      "relativePath": "assets/images/3-3-Coway-6-Bidet.jpg",
+      "bytes": 421012,
+      "sha256": "469b834e1e6b155acf319c95e8abbfe739f500010ad23b1b241e2ac08ab547e6"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/3-Coway-10-MassageChair.jpg",
+      "relativePath": "assets/images/3-3-Coway-10-MassageChair.jpg",
+      "bytes": 470292,
+      "sha256": "62225959abd31007bf7279190240f8b5142235cea8084105ebb0e4bd991ffadb"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/3-Coway-9-Induction.jpg",
+      "relativePath": "assets/images/3-3-Coway-9-Induction.jpg",
+      "bytes": 358040,
+      "sha256": "d94d3f36dc72821ae6a36c1730a3bbe4e494a399badc99b21791c6ea74eb0d60"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/3-Coway-7-softener.jpg",
+      "relativePath": "assets/images/3-3-Coway-7-softener.jpg",
+      "bytes": 178119,
+      "sha256": "9cb75cbeb92fc5da23616be747e7fce47a4442f095407172395fafdaa888e693"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/3-Coway-8-Clothescleaner.jpg",
+      "relativePath": "assets/images/3-3-Coway-8-Clothescleaner.jpg",
+      "bytes": 139385,
+      "sha256": "91f4d2c462409f811f97dbbdcffacdfcad82e8b3fe1fec57f8be83a9eb91dc18"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/3-Coway-11-Mattress.jpg",
+      "relativePath": "assets/images/3-3-Coway-11-Mattress.jpg",
+      "bytes": 722220,
+      "sha256": "54658af7a2ba26ee354cb42976f410bcce8ba64ff072b6b3a9cb050a8d0d88ad"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/9-Cuckoo-1.jpg",
+      "relativePath": "assets/images/3-9-Cuckoo-1.jpg",
+      "bytes": 178462,
+      "sha256": "b36fa2c69c142d8a2500e3d2fad8ea2b1c62eb66f6fe0e75a73578876e4c7090"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/9-Cuckoo-1-purifier.jpg",
+      "relativePath": "assets/images/3-9-Cuckoo-1-purifier.jpg",
+      "bytes": 661453,
+      "sha256": "56b53513e16c7c9ee900a677cc15bb1692644c6396301ca1262eb070d122ecf5"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/9-Cuckoo-2-Airpurifier.jpg",
+      "relativePath": "assets/images/3-9-Cuckoo-2-Airpurifier.jpg",
+      "bytes": 424042,
+      "sha256": "413ca1d0a00b2de5606dd307cb0a543c795793d2ed328d53b526bf6c934b1e44"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/9-Cuckoo-3-Bidet.jpg",
+      "relativePath": "assets/images/3-9-Cuckoo-3-Bidet.jpg",
+      "bytes": 358574,
+      "sha256": "9d46cfbe901aeaddf22e95cfc36d40d121897c21c0d90cff72fdf58b4dfdca7d"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/9-Cuckoo-5-MassageChair.jpg",
+      "relativePath": "assets/images/3-9-Cuckoo-5-MassageChair.jpg",
+      "bytes": 319054,
+      "sha256": "2638d7a1cc3e94dca01b40efd89aeb81aac88d52221d6dbe21d1df8d6d8c0799"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/9-Cuckoo-4-Induction.jpg",
+      "relativePath": "assets/images/3-9-Cuckoo-4-Induction.jpg",
+      "bytes": 184755,
+      "sha256": "c2ad72a19fec2607fb7e3586a650651532e077f7ae5d8f1d6f00963c8f06c642"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/9-Cuckoo-6-Mattress.jpg",
+      "relativePath": "assets/images/3-9-Cuckoo-6-Mattress.jpg",
+      "bytes": 324769,
+      "sha256": "8f7d1baf8ca9267f23832c8cd18e2185677895f0d0c31fb07ce7f2400c67b423"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/7-Hyundai-1.jpg",
+      "relativePath": "assets/images/3-7-Hyundai-1.jpg",
+      "bytes": 194208,
+      "sha256": "aaab6a76959e3ddc315937d2d4fab03aa72bf5ca1983fd4a3540c38b02cac97e"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/7-Hyundai-2-purifier.jpg",
+      "relativePath": "assets/images/3-7-Hyundai-2-purifier.jpg",
+      "bytes": 692417,
+      "sha256": "876541c6a2ed439689bd9e4087497ef26b815d8fe10cb736a1513a33cdd1476a"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/7-Hyundai-3-Airpurifier.jpg",
+      "relativePath": "assets/images/3-7-Hyundai-3-Airpurifier.jpg",
+      "bytes": 342270,
+      "sha256": "933b8ff7ef349229ec8c8c40536fdb461516525ae30a5190b733839d78db5fb0"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/7-Hyundai-4-Bidet.jpg",
+      "relativePath": "assets/images/3-7-Hyundai-4-Bidet.jpg",
+      "bytes": 138041,
+      "sha256": "45eb1d17459f3422ebb915a0977bf280367d3145325cd14a2b8a3db0fe3b553f"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/10-Chungho-1.jpg",
+      "relativePath": "assets/images/3-10-Chungho-1.jpg",
+      "bytes": 222482,
+      "sha256": "f7f9edcb4ef69adc24f0a72f1cb85f0fa862e44c1e5b9ea75837fdfb561b7ad3"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/10-Chungho-1-purifier.jpg",
+      "relativePath": "assets/images/3-10-Chungho-1-purifier.jpg",
+      "bytes": 713616,
+      "sha256": "3e74d6783c3cd953b5ee137044214e9722accd78f774b59494a57fcb6fadd06a"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/10-Chungho-3-Airpurifier.jpg",
+      "relativePath": "assets/images/3-10-Chungho-3-Airpurifier.jpg",
+      "bytes": 456687,
+      "sha256": "b3650fb42effa05757cf1a46030d4cca975ad6723073da8dc62423fc97bb4bd5"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/10-Chungho-4-Bidet.jpg",
+      "relativePath": "assets/images/3-10-Chungho-4-Bidet.jpg",
+      "bytes": 158272,
+      "sha256": "11ef17c975133d66dc9d8e718859a1394815e0af2b01f72508b84d37ba4e1c0a"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/10-Chungho-5-Mattress.jpg",
+      "relativePath": "assets/images/3-10-Chungho-5-Mattress.jpg",
+      "bytes": 192575,
+      "sha256": "fc5490a09979502cb56f8da36c1d40026798cedf75676cf8bf246733609eaa0a"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/4-Kyowon-1.jpg",
+      "relativePath": "assets/images/3-4-Kyowon-1.jpg",
+      "bytes": 151706,
+      "sha256": "cbb553ccd0ac510b34f6796592f2745f0f0716bfa03a969aead671171cf97dd9"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/4-Kyowon-1-purifier.jpg",
+      "relativePath": "assets/images/3-4-Kyowon-1-purifier.jpg",
+      "bytes": 572856,
+      "sha256": "cea021a49846c76e93bcffb380891d76b245b08d91282318add19cb90a06e7f6"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/4-Kyowon-3-Airpurifier.jpg",
+      "relativePath": "assets/images/3-4-Kyowon-3-Airpurifier.jpg",
+      "bytes": 305670,
+      "sha256": "b494c98ad8c30bcc5f1fed603b72b5f834f7fad03fa90eaaf8f63e9770664fd7"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/4-Kyowon-3-Bidet.jpg",
+      "relativePath": "assets/images/3-4-Kyowon-3-Bidet.jpg",
+      "bytes": 290708,
+      "sha256": "8d46c96e4453b2e6aa9356c58d12af570075f3803774ab4ff75679d8220565e7"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/4-Kyowon-4-MassageChair.jpg",
+      "relativePath": "assets/images/3-4-Kyowon-4-MassageChair.jpg",
+      "bytes": 114896,
+      "sha256": "4e110d3d3ccb6c9075f0b1a76ebdb1e7413b4854f66cb8b186f3a300d3b57fb8"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/6-Ruhens-1.jpg",
+      "relativePath": "assets/images/3-6-Ruhens-1.jpg",
+      "bytes": 91263,
+      "sha256": "401cec21d2b1f77a0b34af0505304c89e81e20924f21ed9922b1f543af7c91db"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/6-Ruhens-2-purifier.jpg",
+      "relativePath": "assets/images/3-6-Ruhens-2-purifier.jpg",
+      "bytes": 430664,
+      "sha256": "3c807bc774b971bd448843672717715ea0801bebaa74b3c455c1f876547a5fdd"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/6-Ruhens-3-Airpurifier.jpg",
+      "relativePath": "assets/images/3-6-Ruhens-3-Airpurifier.jpg",
+      "bytes": 156236,
+      "sha256": "761ba7082105f30c66e157e0015b5d9ee6d17d61f502c2fb97b64f2eb1001af7"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/6-Ruhens-4-Bidet.jpg",
+      "relativePath": "assets/images/3-6-Ruhens-4-Bidet.jpg",
+      "bytes": 147269,
+      "sha256": "7cc5cdc833fb55c3084b5c42dcd1b48aa543a48d953b9bd82c99a7e7645da735"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/5-Samsung-1.jpg",
+      "relativePath": "assets/images/3-5-Samsung-1.jpg",
+      "bytes": 153458,
+      "sha256": "767f6f472c2d92332c42b130e9e4d7ec2284bce8f8da2087130a141aa1199764"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/5-Samsung-2-purifier.jpg",
+      "relativePath": "assets/images/3-5-Samsung-2-purifier.jpg",
+      "bytes": 161603,
+      "sha256": "d2ceb619ad2134bd7248d92f4d92e340799c1b1ee5ec9fadf2f8cf0156300b1c"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/5-Samsung-3-Airpurifier.jpg",
+      "relativePath": "assets/images/3-5-Samsung-3-Airpurifier.jpg",
+      "bytes": 183286,
+      "sha256": "18deeb0499dd3be5c01af05c6b96b641716ce16faaca4fd15c7a0f87a8fd3f5f"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/17-airconditioning.jpg",
+      "relativePath": "assets/images/3-17-airconditioning.jpg",
+      "bytes": 302851,
+      "sha256": "764aba8648c5f27500e57509a37daac73eda230aaf08ad20470d23ae2d56d720"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/5-Samsung-2-dryer.jpg",
+      "relativePath": "assets/images/3-5-Samsung-2-dryer.jpg",
+      "bytes": 148094,
+      "sha256": "e4c1db2ea525479ba2063f4dc679656f03533c0a1f246b2cf53919b4d48c641d"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/5-Samsung-3-AirDresser.jpg",
+      "relativePath": "assets/images/3-5-Samsung-3-AirDresser.jpg",
+      "bytes": 190601,
+      "sha256": "0ad99d550f660d22d38a4e547d1f4d7065b399848b2ff0fff49287e1e913df6c"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/8-Carrier-1.jpg",
+      "relativePath": "assets/images/3-8-Carrier-1.jpg",
+      "bytes": 3504,
+      "sha256": "5b52b9f7dd9a088178534b4a9bd2836010364415aaaf67538f629c684bb7f22d"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/8-Carrier-2-airconditioning.jpg",
+      "relativePath": "assets/images/3-8-Carrier-2-airconditioning.jpg",
+      "bytes": 280042,
+      "sha256": "7ce06d7d4f6c09e933b19a611da62f0a1d8db3670ea8e30cc0b44bb91138f2ed"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/8-Carrier-2-airconditioning2.jpg",
+      "relativePath": "assets/images/3-8-Carrier-2-airconditioning2.jpg",
+      "bytes": 251688,
+      "sha256": "90e3ec849c7f707f2148b14ce3e2b8af89367801ce55bcd1f3842b2110bde5bd"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/15-FoodWasteProcessor.jpg",
+      "relativePath": "assets/images/3-15-FoodWasteProcessor.jpg",
+      "bytes": 262902,
+      "sha256": "e4c26a06b5f88bcc0b4c65c919fb45a83a15fd7a0e1bbb990e35a71c2f549bd3"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/99-Washer-dryer-Collection.jpg",
+      "relativePath": "assets/images/3-99-Washer-dryer-Collection.jpg",
+      "bytes": 452384,
+      "sha256": "4bd5cde7ec3602b5bf7e2fd582a90b0654f7fe7411995cd13408d2ac039a7202"
+    },
+    {
+      "url": "https://semoga.speedgabia.com/3/99-refrigerator-Collection.jpg",
+      "relativePath": "assets/images/3-99-refrigerator-Collection.jpg",
+      "bytes": 396217,
+      "sha256": "50ba8239ae2b43a13a4465b84cf9df43590e9d54edc3968f26ad8ff280ebc4cc"
+    }
+  ]
+}
